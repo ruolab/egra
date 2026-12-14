@@ -1,0 +1,20 @@
+[build-system]
+requires = ["maturin>=1.16,<2.0"]
+build-backend = "maturin"
+
+[project]
+name = "ruo-graphics"
+version = "0.1.0"
+description = "Ruo graphics engine: GPU 2D and 3D rendering"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Ruo Lab" }]
+classifiers = [
+    "Programming Language :: Rust",
+    "Programming Language :: Python :: Implementation :: CPython",
+]
+
+[tool.maturin]
+features = ["pyo3/extension-module"]
+python-source = "python"
+module-name = "ruo_graphics._native"

@@ -1,11 +1,11 @@
 [package]
-name = "ruo-graphics"
+name = "lumex"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
 
 [lib]
-name = "ruo_graphics"
+name = "lumex"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]

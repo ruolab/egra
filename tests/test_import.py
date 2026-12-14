@@ -1,5 +1,5 @@
-import ruo_graphics
+import lumex
 
 
 def test_version_is_exposed() -> None:
-    assert ruo_graphics.version() == "0.1.0"
+    assert lumex.version() == "0.1.0"

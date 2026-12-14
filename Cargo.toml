@@ -1,11 +1,11 @@
 [package]
-name = "lumex"
+name = "egra"
 version = "0.1.0"
 edition = "2024"
 license = "MIT"
 
 [lib]
-name = "lumex"
+name = "egra"
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
